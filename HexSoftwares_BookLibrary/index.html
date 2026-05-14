@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Book Library</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="decorations" aria-hidden="true">
+    <svg class="doodle doodle-curve" viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg">
+      <path d="M14 94 C64 14, 120 160, 208 48" stroke="#1b1b28" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="8 8"/>
+      <circle cx="17" cy="93" r="5" fill="#1b1b28" />
+      <circle cx="209" cy="48" r="5" fill="#1b1b28" />
+    </svg>
+    <svg class="doodle doodle-star" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <path d="M50 9 L61 38 L92 38 L66 57 L76 88 L50 71 L24 88 L34 57 L8 38 L39 38 Z" fill="none" stroke="#1b1b28" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+    </svg>
+    <svg class="doodle doodle-bubble" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="88" cy="104" r="52" fill="none" stroke="#1b1b28" stroke-width="3" stroke-dasharray="6 6"/>
+      <circle cx="74" cy="92" r="6" fill="#1b1b28" />
+      <circle cx="114" cy="118" r="5" fill="#1b1b28" />
+      <path d="M50 75 C72 90, 112 90, 130 70" fill="none" stroke="#1b1b28" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 5"/>
+    </svg>
+    <svg class="art-blob art-blob-1" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+      <path d="M24 27C28 12 47 1 64 3c18 2 45 6 58 21 13 15 19 40 13 58-6 18-26 33-44 40-18 7-36 7-50-3-14-11-18-35-11-54 5-14 11-23 14-25z" fill="#ca5b91" />
+    </svg>
+    <svg class="art-blob art-blob-2" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+      <path d="M148 18c16 24 16 61 0 87-15 25-50 33-77 38-27 5-55 6-69-16-13-20-9-54 6-76 16-23 45-41 73-45 18-2 42 2 67 12z" fill="#f4a25f" />
+    </svg>
+    <svg class="art-blob art-blob-3" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+      <path d="M22 64c6-26 38-42 66-44 28-2 54 16 61 40 7 23-3 50-21 66-19 18-46 23-67 18-21-5-37-23-39-40-2-19 3-35 0-40z" fill="#ec5f48" />
+    </svg>
+    <svg class="art-blob art-blob-4" viewBox="0 0 170 170" xmlns="http://www.w3.org/2000/svg">
+      <path d="M35 8c25-1 60 9 75 27 15 18 12 47 0 71-11 22-29 37-49 45-20 7-44 8-58-11-14-19-12-50 4-72 15-20 29-34 28-60z" fill="#7fc4af" />
+    </svg>
+    <svg class="art-blob art-blob-5" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+      <path d="M21 37c12-20 40-32 64-29 24 3 52 18 58 40 6 22-8 48-28 62-20 15-46 19-66 11-20-8-34-30-37-54-3-24 7-41 9-50z" fill="#f9d6c8" />
+    </svg>
+    <svg class="art-blob art-blob-6" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <path d="M42 22c28-1 57 2 78 19 21 18 33 51 28 78-5 27-27 49-53 59-26 10-58 5-76-15-18-20-20-53-9-79 11-27 30-45 32-62z" fill="#d3ebd9" />
+    </svg>
+    <svg class="doodle doodle-line" viewBox="0 0 180 160" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 140 C60 40, 120 40, 160 100" fill="none" stroke="#1b1b28" stroke-width="2" stroke-dasharray="6 10" stroke-linecap="round" />
+    </svg>
+  </div>
+  <div class="page-shell">
+    <header class="page-header">
+      <div class="hero-panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Personal Library</p>
+          <h1>Chapter Vault Bookshelf</h1>
+          <p class="hero-description">Explore a curated library with story-rich visuals, soft editorial layout, and playful learning energy.</p>
+          <div class="hero-cta-row">
+            <button id="addBookBtn" class="primary-btn">Add New Book</button>
+            <div class="search-group">
+              <input id="searchInput" type="search" placeholder="Search books, authors or genres" />
+              <span class="search-icon"></span>
+            </div>
+          </div>
+          <div class="hero-category-nav">
+            <a href="#">Books</a>
+            <a href="#">Authors</a>
+            <a href="#">Genres</a>
+            <a href="#">Lists</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="images/pexels-mlkbnl-9247606.jpg" alt="Child reading a book in a cozy library" />
+          <div class="hero-doodle hero-doodle-1"></div>
+          <div class="hero-doodle hero-doodle-2"></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="filter-panel">
+        <div>
+          <h2>Filter by genre</h2>
+          <div id="genreFilters" class="genre-list"></div>
+        </div>
+        <div class="sort-panel">
+          <label for="categorySelect">Category</label>
+          <select id="categorySelect">
+            <option value="all">All categories</option>
+          </select>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-header">
+          <h2>Library</h2>
+          <span id="resultCount" class="result-count"></span>
+        </div>
+        <div id="bookGrid" class="book-grid"></div>
+      </section>
+
+      <section class="history-panel">
+        <div class="section-header">
+          <h2>Borrowing History</h2>
+        </div>
+        <div class="history-card">
+          <table id="historyTable">
+            <thead>
+              <tr>
+                <th>Book</th>
+                <th>Author</th>
+                <th>Status</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+          <p class="history-note">Borrowing history persists locally in your browser.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-panel">
+      <button id="closeModal" class="close-button">✕</button>
+      <h3>Add a Book</h3>
+      <form id="bookForm">
+        <label>
+          Title
+          <input id="bookTitle" type="text" required />
+        </label>
+        <label>
+          Author
+          <input id="bookAuthor" type="text" required />
+        </label>
+        <label>
+          Genre
+          <input id="bookGenre" type="text" required />
+        </label>
+        <label>
+          Summary
+          <textarea id="bookSummary" rows="4" placeholder="A short description"></textarea>
+        </label>
+        <button type="submit" class="primary-btn">Save Book</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
